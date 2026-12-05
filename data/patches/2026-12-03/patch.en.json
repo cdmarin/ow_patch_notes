@@ -1,0 +1,67 @@
+{
+  "version": "unknown",
+  "date": "2026-12-03",
+  "title": "3 de Diciembre 2026",
+  "sections": {
+    "stadium": {
+      "intro": "",
+      "roles": {
+        "Tanque": [],
+        "Daño": [],
+        "Apoyo": []
+      },
+      "generalItems": []
+    },
+    "arcade": {
+      "intro": "",
+      "roles": {
+        "Tanque": [],
+        "Daño": [],
+        "Apoyo": []
+      },
+      "generalItems": []
+    },
+    "gameBase": {
+      "intro": "We previously introduced a change to map voting which deprioritized maps which no one voted for in previous matches (April 14, 2026). This change has been reverted, as we believe this feature proved to be too strong and didn’t help players experience a variety of maps.\nIncreased required margin for a Landslide map selection from 6 to 7 votes.",
+      "roles": {
+        "Tanque": [],
+        "Daño": [],
+        "Apoyo": []
+      },
+      "generalItems": [
+        {
+          "name": "Hotfix Update",
+          "desc": "This is a hotfix update. Replay codes from the November 3 patch are still available.",
+          "changes": [
+            {
+              "title": "Hotfix Update",
+              "type": "adjust",
+              "details": [
+                "This is a hotfix update. Replay codes from the November 3 patch are still available."
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Map Voting",
+          "desc": "",
+          "changes": [
+            {
+              "title": "Map Voting",
+              "type": "buff",
+              "details": [
+                "We previously introduced a change to map voting which deprioritized maps which no one voted for in previous matches (April 14, 2026). This change has been reverted, as we believe this feature proved to be too strong and didn’t help players experience a variety of maps.",
+                "Increased required margin for a Landslide map selection from 6 to 7 votes."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "maps": [],
+    "system": [],
+    "bugFixes": []
+  },
+  "translated": false,
+  "language": "en"
+}
